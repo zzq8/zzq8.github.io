@@ -30,6 +30,32 @@ git tree via: https://blog.miniasp.com/post/2023/10/29/git-worktree-manage-multi
 
 
 
+
+
+idea 开发, 回滚
+
+-q: revert vs drop
+
+|                       | revert            | drop（rebase）                  |
+| --------------------- | ----------------- | ------------------------------- |
+| 原提交是否还在 log 里 | 还在              | 不在                            |
+| 是否新增提交          | 是（Revert 提交） | 否（整条被删）                  |
+| 是否改已有提交的 hash | 否                | 是                              |
+| 已 push 的共享分支    | 首选              | 一般避免，除非协调好 force push |
+
+怎么选：远程上、要保留完整审计轨迹 → revert；本地或私有分支、**想历史干净、像没提交过** → rebase drop（或配合 reset）。
+
+
+
+-q: 如果要回滚能只回滚这单个 pr 吗? 如果这个 pr 后面还有很多提交呢
+
+git revert -m 1 61f5c7f9b -n
+
+* 只把反算出来的差异放进暂存区，不提交
+* -m 是 mainline（主线） 的缩写：revert 一个合并提交时，git 需要知道“以哪个父提交为基准”去反算差异。
+
+
+
 #### 配置 /SKILL 技能
 
 [SKILL -> git-commit-helper](https://skillsmp.com/skills/davila7-claude-code-templates-cli-tool-components-skills-development-git-commit-helper-skill-md)

@@ -24,13 +24,9 @@ icon: boxicons:robot
   <details>
   <summary>ultracode 解释</summary>
   <p>
-  对，ultracode 是 Claude Code（harness 层）独有的，不是 model 层面的。这里需要拆成两层来看，因为 /effort 实际上同时调了两个不同层面的旋钮：
-  两个层面的拆分
-  维度: 推理强度（思考预算：low→max）
-  归属: ½ model 层，½ CC 层
-  说明: 「扩展思考」能力本身是底层模型/API 支持的（thinking.budget_tokens）；但
-  low/medium/high/xhigh/max 这套档位命名与分级是 Claude Code 的封装。换一个 harness
-  调同一个模型，也能调思考预算，但不会叫这些名字。
+  对，ultracode 是 Claude Code（harness 层）独有的，不是 model 层面的。
+  
+  开启后，每个实质性任务都会自动编排 dynamic workflow：理解 → 修改 → 验证可以连跑好几个，多 agent 并行、对抗式交叉验证，同时放宽 Large workflow 警告和并发上限。token 成本显著上升
   ────────────────────────────────────────
   维度: ultracode 工作流编排
   归属: 纯 CC harness 层
@@ -63,7 +59,7 @@ icon: boxicons:robot
 
 **Claude Code plugin**
 
-* https://github.com/jarrodwatts/claude-hud1234111111122222443
+* https://github.com/jarrodwatts/claude-hud
 
 
 
@@ -275,32 +271,7 @@ Neo4j 里大致：
 
 
 
-## 五、最佳实践
-
-### Matt Pocock 的 Claude Code 技能集
-
-<img src="https://image.233377.xyz/2026/image-20261015145504100.png" alt="image-20261015145504100" style="zoom: 33%;" />
-
-https://yudesk.dev/docs/notes/matt-pocock-skills/overview#%E7%9C%9F%E6%AD%A3%E6%AF%8F%E5%A4%A9%E7%94%A8%E7%9A%84-5-%E4%B8%AA-skill
-
-- grill me 【解决需求对其】
-  - https://yudesk.dev/blog/grill-me-html
-  - 最大的实际差异是「**急不急**」。Plan mode 急着开干，grill-me 不急——它把「想清楚」当作主任务而不是序章。
-- to-PRD + to-Issues
-- tdd 【用红绿重构强迫 AI 走小步】
-  - 为什么需要 TDD (防作弊机制, 失败模式：「AI 做对了东西，但跑不起来」)
-    - 写程序需要 垂直开发 (vertical), 而不是纵向一股脑写. vertical 的好处是写一个小点就可以立马验证一个小点
-    - AI 是个作弊仔 (先写好程序再写测试的话【讨好你，基于自己写的错误的程序写错误测试】)
-
-### playwright 浏览器自动化方案 - ego lite
-
-[跟大家分享一下我构建Agent端到端测试的一套方案：](https://x.com/huangtongxueh/status/2109687887264681986) 
-
-**pi + DeepSeek Flash + ego lite** 主要用来完成日常开发的自动化测试
-
-ego lite：负责实际操作浏览器，包括页面交互、状态读取和结果验证，开源，可以丝滑导入你的chrome配置 
-
-
+### Rag 评估 - todo
 
 
 

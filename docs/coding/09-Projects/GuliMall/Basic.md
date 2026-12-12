@@ -119,8 +119,8 @@ docker run -p 3306:3306 --name mysql \
 
 --- 3 进入容器 ---
 #验证 以root身份进入mysql容器内部  root@f126639a0424:/#  -it【交互模式】  bin/bash【控制台】
-docker exec -it 容器名称|容器id bin/bash
-docker exec -it mysql bin/bash
+docker exec -it 容器名称|容器id /bin/bash
+docker exec -it mysql /bin/bash
 ```
 
 ![image-20220724160235682](https://pub-83c20763effa4ac69b4d6a9e22c9936e.r2.dev/img/202207241602886.png)
@@ -280,7 +280,7 @@ ES6 & Vue 快速入门
 >        age: 21,
 >        language: ['java', 'js', 'css']
 >    }
->                                                                                  
+>                                                                                     
 >    // var hello1 = (param) => console.log("hello," + param.name);
 >    // hello1(person);
 >    var hello2 = ({name}) => console.log("hello," + name);

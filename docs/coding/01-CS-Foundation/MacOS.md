@@ -43,21 +43,23 @@ brew install --cask \
   sogouinput \
   eudic \
   thor \
-  gas-mask \
   typora \
+  microsoft-excel \
   caffeine \
   ghostty \
   mos \
-
-  cc-switch \
-  docker \
-  open-island \
-  docker-desktop \
-  input0 \
-  licecap \
   postman \
 	visual-studio-code \
   wechat \
+  cc-switch \
+  
+  docker \
+  docker-desktop \
+
+tripmode \
+  input0 \
+  licecap \
+  gas-mask \
   telegram \
   iina \
   obs \
@@ -171,8 +173,9 @@ cmd control z x 可以切分组
 >
 > - Insert nums
 > - pretty json (虽然这里面有 jq, 但是还是可以单独再下个 jq 那个 filter finder 框会在当前页展开更方便)
-> - CoolBase64
+> - jq
 > - jsonPath
+> - CoolBase64
 >
 > 常用 py:
 >
@@ -789,6 +792,7 @@ Finder
 
 
 * cmd+ctrl+f 全屏
+* Option + Command + D: Mac 隐藏和显示程序坞（Dock）的快捷键是 
 
 ## 四、Technique
 
@@ -874,6 +878,10 @@ XD: 此时隐私安全性里就多了一项: `任何来源`
 * 在官网这里 [键位映射表](https://support.typora.io/Shortcut-Keys/#change-shortcut-keys) 搜名字（应该也可打开软件直接看菜单栏！），要对应起来，Mac 设置到 App 快捷键
 
 <img src="http://pub-83c20763effa4ac69b4d6a9e22c9936e.r2.dev/img/image-20231215180744304.png" alt="image-20231215180744304" style="zoom: 25%;" />
+
+* 【改键】Tab：按一下即可输入焦点切换符号（⇥） XD 这个是 tab 键 `->|`
+  * 显示上一个标签页
+  * 显示下一个标签页
 
 ### 为什么 Vue 项目总是在 1024 端口启动？
 

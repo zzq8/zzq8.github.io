@@ -118,6 +118,21 @@ Java有哪些类加载器，双亲委派模型是什么，为什么要这样设�
 
 
 
+-D 是什么意思
+
+在 VM options 中，-D 用来设置 Java 系统属性，格式是：
+
+-D属性名=属性值
+
+```
+D 是 define 的缩写：用 -D 定义一个 Java 系统属性。
+可以这样记：-Dname=value = define a property（定义一个属性）。
+```
+
+
+
+
+
 
 
 #### # Java 内存区域
@@ -386,3 +401,4 @@ Eden 新生代垃圾回收 --> survivor 区 (S0, S1都有可能)
 
 ![image-20240326115638077](http://pub-83c20763effa4ac69b4d6a9e22c9936e.r2.dev/img/image-20240326115638077.png)
 
+ç

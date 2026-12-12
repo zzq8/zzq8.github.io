@@ -60,6 +60,9 @@ matches:
   - trigger: ";ps"
     replace: ps -ef | grep $|$
 
+  - trigger: ";grep"
+    replace: grep -Fn '$|$' admin.log | tail -n 5
+
   # code
   - trigger: ";sys"
     replace: System.out.println($|$);
@@ -68,10 +71,25 @@ matches:
     replace: console.log($|$)
 
   - trigger: ";sel"
-    replace: select * from $|$
+    replace: select * from {{clipb}}
+    vars:
+      - name: "clipb"
+        type: "clipboard"
+
+  - trigger: ";cou"
+    replace: select count(*) from {{clipb}}
+    vars:
+      - name: "clipb"
+        type: "clipboard"
+
+  - trigger: ";docker ps"
+    replace: docker ps -a --format '{{.ID}}  {{.Names}}  {{.Image}}  {{.Status}}' | grep -i zanmall
+
+  # - trigger: ";red"
+  #   replace: <span style="color:red">$|$</span>
 
   - trigger: ";red"
-    replace: <span style="color:red">$|$</span>
+    replace: <color:red>$|$</color>
   
   - trigger: ";summary"
     replace: |-
@@ -80,6 +98,33 @@ matches:
             <p></p>
             </details>
 
+  # UML
+  - trigger: ";sequence"
+    replace: |-
+      @startuml
+
+      autonumber
+
+      actor "User" as u
+      participant Business as b
+      database DB as db
+      database Redis as r
+
+      == $|$ ==
+      u->b: Test
+
+      @enduml
+
+  # JMSK
+  - trigger: ";local"
+    replace: http://localhost:8107
+
+  - trigger: ";local"
+    replace: http://localhost:8107
+
+  - trigger: ";ssh"
+    replace: Qwer1234!
+
   # emoji
   - trigger: ";star"
     replace: "✨"
@@ -87,10 +132,19 @@ matches:
   - trigger: ";think"
     replace: "🤔" 
 
-  - trigger: ";todo"
+  - trigger: ";sword"
     replace: "🤺"
 
+  - trigger: ";todo"
+    replace: "// todo @zzq "
+
+  - trigger: ";stodo"
+    replace: "-- todo @zzq "
+
   - trigger: ";yes"
+    replace: "✅"
+
+  - trigger: ";right"
     replace: "✅"
 
   - trigger: ";nope"

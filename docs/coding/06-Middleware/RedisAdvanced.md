@@ -7,6 +7,9 @@ updated: 2025-09-22 23:48:08
 用过的数据结构
 
 - String
+  - org.redisson.Redisson#getBucket(java.lang.String)
+    - 场景: 存优惠券某一刻的快照, 审批的时候回放出来 
+    - vs hash: hash 存不了嵌套
 - hash (userInfo ?)
 - zset (限流 / 排行榜)
 - list (以前没有 stream 的时候用它做的简单 mq)

@@ -1,5 +1,6 @@
 # 先开代理，不然会很慢（依赖第一步）
-# export https_proxy=http://127.0.0.1:7890 http_proxy=http://127.0.0.1:7890 all_proxy=socks5://127.0.0.1:7890
+# todo 看能不能识别到本机 clash 开启 / 已经能访问外网, 然后再设置这个 proxy
+export https_proxy=http://127.0.0.1:7890 http_proxy=http://127.0.0.1:7890 all_proxy=socks5://127.0.0.1:7890
 
 # Disable brew auto update
 export HOMEBREW_NO_AUTO_UPDATE=1
@@ -16,9 +17,11 @@ plugins=(
 # Alias
 alias python='python3'
 alias cc='claude'
-alias repo='cd /Users/xd/Documents/GitRepo'
-alias upor='cd /Users/xd/Library/Mobile\ Documents/com\~apple\~CloudDocs/upor'
-alias resume='cd /Users/xd/Library/Mobile\ Documents/com\~apple\~CloudDocs/Resume'
+alias repo='cd /Users/$USER/Documents/GitRepo'
+alias icloud='cd /Users/$USER/Library/Mobile\ Documents/com\~apple\~CloudDocs'
+alias upor='cd /Users/$USER/Library/Mobile\ Documents/com\~apple\~CloudDocs/upor'
+alias resume='cd /Users/$USER/Library/Mobile\ Documents/com\~apple\~CloudDocs/Resume'
+alias doc='cd /Users/dev/Library/Mobile\ Documents/com\~apple\~CloudDocs/upor/docs/coding'
 # alias ,ms="%PATH/TO/MY/SCRIPT%"
 # alias ,ip="ipconfig getifaddr en0"
 # alias ,sshconfig="vim ~/.ssh/config"
@@ -158,10 +161,12 @@ fi
 unset __conda_setup
 # <<< conda initialize <<<
 export PATH="$HOME/.local/bin:$PATH"
+export JAVA_HOME=$(/usr/libexec/java_home -v 17)
 
 # customize
 export PATH="/Applications/Sublime Text.app/Contents/SharedSupport/bin:$PATH"
 
 #  Test link 2-3
-export PATH="/Users/xd/.local/bin:$PATH"  # Added by Deck.app
+export PATH="/Users/$USER/.local/bin:$PATH"  # Added by Deck.app
 export PATH="/opt/homebrew/opt/mysql-client/bin:$PATH"
+export PATH="/Users/dev/.local/bin:$PATH"  # Added by Deck.app
