@@ -1,0 +1,233 @@
+{
+  "main": {
+    "id": "f3dff9259203c163",
+    "type": "split",
+    "children": [
+      {
+        "id": "33f38d69a1c78a0a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b9ac355309a9bca8",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "新标签页"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "bfce77aa106beba5",
+    "type": "split",
+    "children": [
+      {
+        "id": "ee6ba9f29c6d3c0f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "bf23a27fb3beb192",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "a266f9317e63e661",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "c50d7772a634567b",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "902958d64b4b8580",
+    "type": "split",
+    "children": [
+      {
+        "id": "f052365bccedc4ea",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d5e1adad4ee47f24",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "反向链接"
+            }
+          },
+          {
+            "id": "75f2ae43a00da5e0",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "出链"
+            }
+          },
+          {
+            "id": "c87709c43f91d96e",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "d3c1049d61164b66",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "fa6444078153a8aa",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "bf23a27fb3beb192",
+  "lastOpenFiles": [
+    "docs/coding/我的日常开发工作流~.md",
+    "docs/coding/我的日常开发工作流.md",
+    "docs/coding/系分模板~.md",
+    "docs/coding/系分模板.md",
+    "docs 2/《Java面试指北》/面经篇/大厂/img/小红书四年经验社招面试，过了！/1740060530476-1929a774-54d1-49b3-a5ca-25f8d682941a-390178.png",
+    "docs 2/《Java面试指北》/面经篇/大厂/img/小红书四年经验社招面试，过了！/1740059904609-d4893fdf-91f2-4b78-b38f-a4810c0197bc-577813.png",
+    "docs 2/《Java面试指北》/面经篇/大厂/img/小红书四年经验社招面试，过了！/1682343780245-f36c1bf8-d465-4b38-ba57-6982ed416cab-944258.png",
+    "docs 2/《Java面试指北》/面经篇/大厂/img/小红书四年经验社招面试，过了！/1682343780239-04dabb29-1522-4700-b7e2-f6ad3d20db5e-967185.png",
+    "docs 2/《Java面试指北》/面经篇/大厂/img/小红书四年经验社招面试，过了！/1682304282981-5ff42a58-7f7c-4500-8298-b8d503d4ebca-859982.png",
+    "docs 2/《Java面试指北》/面经篇/大厂/img/小红书四年经验社招面试，过了！/1679897825638-548ee458-f6db-4bef-8387-4c47d48be9a6-982975.png",
+    "docs 2/《Java面试指北》/面经篇/大厂/img/小红书四年经验社招面试，过了！/1678523486761-b449181f-7480-4a72-9fa2-dc73a71af7b1-335098.png",
+    "docs 2/《Java面试指北》/面经篇/大厂/img/小红书四年经验社招面试，过了！/1678523486690-07adef44-b567-45ff-90dc-c8fe531e07fc-372427.png",
+    "docs 2/《Java面试指北》/面经篇/大厂/img/小红书四年经验社招面试，过了！/1678523486507-c5b04c9b-f866-4e6a-8a72-0c2ea64fa552-218806.png",
+    "docs 2/《Java面试指北》/面经篇/大厂/img/小红书四年经验社招面试，过了！/1678523486450-70590082-df5a-4db1-b32a-616c4282dd1a-709265.png",
+    "docs 2/《Java面试指北》/面经篇/必看/attachments/拿到腾讯、字节跳动等大厂后端实习offer了！/ltyzzz面试经验分享.pdf",
+    "docs 2/《Java面试指北》/面经篇/大厂/img/小红书四年经验社招面试，过了！",
+    "docs 2/《Java面试指北》/面经篇/大厂/img/美团、华为、字节（已获offer）春招面经（附参考答案）",
+    "docs 2/《Java面试指北》/面经篇/大厂/img/字节跳动Java后端实习面经（附参考答案）",
+    "docs 2/《Java面试指北》/面经篇/大厂/img/⭐️美团面试，拷打了两个多小时",
+    "docs 2/《Java面试指北》/面经篇/大厂/img/⭐️快手校招面试，难度不大，但体验感很差！",
+    "docs 2/《Java面试指北》/面经篇/大厂/img/⭐️小红书校招面试，有点难度！",
+    "docs 2/《Java面试指北》/面经篇/大厂/img/⭐️字节抖音电商一面，被虐的很惨！",
+    "docs 2/《Java面试指北》/面经篇/必看/img/大厂四年，2024阿里、字节、蚂蚁、小红书面试经历分享",
+    "docs 2/《Java面试指北》/面经篇/必看/img/四年半经验社招，腾讯、滴滴、字节、京东、快手、美团、蚂蚁等大中厂面试总结",
+    "docs 2/《Java面试指北》/面经篇/大厂/虾皮，网易云，京东，阿里校招面经！附参考答案.md",
+    "docs 2/《Java面试指北》/面经篇/必看/四年半经验社招，腾讯、滴滴、字节、京东、快手、美团、蚂蚁等大中厂面试总结.md",
+    "docs 2/《Java面试指北》/面经篇/大厂/美团、华为、字节（已获offer）春招面经（附参考答案）.md",
+    "docs 2/《Java面试指北》/面经篇/大厂/硕2，2024淘天、字节、快手、滴滴面经分享.md",
+    "docs 2/《Java面试指北》/面经篇/大厂/小红书四年经验社招面试，过了！.md",
+    "docs 2/《Java面试指北》/面经篇/大厂/字节跳动Java后端实习面经（附参考答案）.md",
+    "docs 2/《Java面试指北》/面经篇/大厂/华为_字节_腾讯_京东_网易_滴滴面经分享（6个offer）.md",
+    "docs 2/《Java面试指北》/面经篇/大厂/从考研失败到收获到自己满意的Offer.md",
+    "docs 2/《Java面试指北》/面经篇/大厂/上海三年半社招，PDD、字节及证券面经.md",
+    "docs 2/《Java面试指北》/面经篇/大厂/五面阿里，终获offer.md",
+    "docs 2/《Java面试指北》/面经篇/大厂/京东两年经验社招面经.md",
+    "docs 2/《Java面试指北》/面经篇/大厂/⭐️美团面试，拷打了两个多小时.md",
+    "docs 2/《Java面试指北》/面经篇/大厂/⭐️快手校招面试，难度不大，但体验感很差！.md",
+    "docs 2/《Java面试指北》/面经篇/大厂/⭐️小红书校招面试，有点难度！.md",
+    "docs 2/《Java面试指北》/面经篇/大厂/NLP转后端开发，顺利拿到字节实习offer！！.md",
+    "docs 2/《Java面试指北》/面经篇/大厂/⭐️字节抖音电商一面，被虐的很惨！.md",
+    "docs 2/《Java面试指北》/面经篇/大厂/Java后端社招两年半，拿了10多个offer！.md",
+    "docs 2/《Java面试指北》/面经篇/大厂/2年经验，2021阿里、头条、美团，滴滴，京东面经.md",
+    "docs 2/《Java面试指北》/面经篇/大厂/2年经验大厂（网易、字节、B站、阿里...）面经分享.md",
+    "docs 2/《Java面试指北》/面经篇/必看/拿到腾讯、字节跳动等大厂后端实习offer了！.md",
+    "docs 2/《Java面试指北》/面经篇/必看/大厂四年，2024阿里、字节、蚂蚁、小红书面试经历分享.md",
+    "docs 2/《Java面试指北》/面经篇/必看/双非本科、0实习、0比赛项目经历。3个月上岸百度.md"
+  ]
+}

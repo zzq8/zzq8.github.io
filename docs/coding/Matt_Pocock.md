@@ -1,8 +1,35 @@
 本篇: 针对 agent 的实际使用指南
 
+1 obsidian
+
+
+## 文档思路
+
+- [ ] 给一下日常 Daily 列表
 
 
 
+自己的 ai agent 开发工作流 (待画图)
+
+1. 先用 sublime 梳理清楚需求 (用 md 来分层级标题, 有序无序列表整理清楚 --> llm 这种偏结构化的预料更好符合它)
+   /grill-me-html 处理
+
+
+
+现在我用的 agents.md 提示词贴出来 (+skill, +mcp)
+
+- openai 那个牛的
+  - OpenAI创始成员Karpathy
+- matt pocock 开发重度依赖, 和 superpowers 比更轻量
+- 最后才是自己 vibe coding 中涉及到的牛皮藓难解决的点 + 项目的特定说明
+
+
+
+
+
+
+
+---
 
 
 
@@ -144,6 +171,7 @@ flowchart LR
    * 我一般用那个 blog 自己搞的 [grill-me-html](https://yudesk.dev/blog/grill-me-html) 比较多
    * 最大的实际差异是「**急不急**」。Plan mode 急着开干，grill-me 不急——它把「想清楚」当作主任务而不是序章。
 
+<img src="https://image.233377.xyz/2026/image-20261215100321014.png" alt="image-20261215100321014" style="zoom:33%;" />
 
 
 1. 直接当前 session 实现
@@ -194,6 +222,10 @@ flowchart LR
 
 
 
+* in-your-own-words
+  * 土豆姐说的, 一行提示词, 她爱用
+  * Restate in your own words what you think the user's goals are and what problem they're trying to solve.
+
 
 
 ✨ **doctor**: 检查 system_prompt, skill 这些提示词有没有冲突
@@ -217,6 +249,12 @@ ego-browser
 ego lite：负责实际操作浏览器，包括页面交互、状态读取和结果验证，开源，可以丝滑导入你的chrome配置 
 
 
+
+亮点
+
+* 号称比 playwright 快 2.5 倍, 专门针对 agent 做的
+* 直接无感同步 chrome 一切东西
+* workspace 概念, 理论上内存足够的话可并行处理一堆任务
 
 ## 提效
 

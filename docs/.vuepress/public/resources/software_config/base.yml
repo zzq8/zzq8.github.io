@@ -56,12 +56,18 @@ matches:
   - trigger: ";gmail"
     replace: "1024zzq@gmail.com"
 
-  # shell
+  # shell (ssh)
   - trigger: ";ps"
     replace: ps -ef | grep $|$
 
   - trigger: ";grep"
     replace: grep -Fn '$|$' admin.log | tail -n 5
+
+  - trigger: ";docker ps"
+    replace: docker ps -a --format '{{.ID}}  {{.Names}}  {{.Image}}  {{.Status}}' | grep -i zanmall
+ 
+  - trigger: ";copy"
+    replace: "| (printf '\033]52;c;'; base64 -w0; printf '\a')"
 
   # code
   - trigger: ";sys"
@@ -81,9 +87,6 @@ matches:
     vars:
       - name: "clipb"
         type: "clipboard"
-
-  - trigger: ";docker ps"
-    replace: docker ps -a --format '{{.ID}}  {{.Names}}  {{.Image}}  {{.Status}}' | grep -i zanmall
 
   # - trigger: ";red"
   #   replace: <span style="color:red">$|$</span>

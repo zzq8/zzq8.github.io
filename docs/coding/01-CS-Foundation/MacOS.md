@@ -220,12 +220,17 @@ via [Default (OSX).sublime-keymap](/resources/Default%20(OSX).sublime-keymap)
 #### plungin
 
 > Json - 去除转义后格式化
+>
+> ```
+> - q: sublime 快速打开 plugin 目录的方式
+>   a: 按下快捷键 Ctrl + Shift + P（Mac 为 Cmd + Shift + P）调出命令面板。输入 Browse Packages。
+> ```
 
 [CloseOtherTabs.py](/resources/sublime-plugins/CloseOtherTabs.py)
 
-[escape_string.py](/resources/sublime-plugins/escape_string.py)
+[escape_string.py](/resources/sublime-plugins/escape_string.py) (转义)
 
-[json_unescape.py](/resources/sublime-plugins/json_unescape.py)
+[json_unescape.py](/resources/sublime-plugins/json_unescape.py) (去除转义)
 
 ```python
 # 文件路径：
